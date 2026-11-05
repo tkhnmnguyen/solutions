@@ -1,1 +1,1 @@
-Project Euler code
+Python solutions
