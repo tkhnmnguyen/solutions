@@ -8,10 +8,11 @@ def collatz(n):
             n = 3 * n + 1
             counter += 1
     return counter
+
 first = collatz(1)
 largest = dict(num = 1, count = first)
 for i in range(3, 1000000):
     if collatz(i) > largest['count']:
         largest['num'] = i
         largest['count'] = collatz(i)
-print(largest)
+print(largest['num'])
